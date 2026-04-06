@@ -47,17 +47,13 @@ body {
     margin-top: 100px;
 }
 
-.want_box1 {
+.want_box_one {
     text-align: start;
-    font-size: 34px;
+    font-size: 30px;
     width: 50%;
 }
 
-.want_box2 {
-    width: 50%;
-}
-
-.want_items2 {
+.want_items_paragraph {
     margin-top: 20px;
     color: #777;
     font-size: 28px;
@@ -150,7 +146,7 @@ hr {
     margin-bottom: 50px;
 }
 
-.we_box2 {
+.we_box_img {
     text-align: start;
 }
 
@@ -219,7 +215,7 @@ hr {
     margin: 0;
 }
 
-.choose_mini_box1 {
+.choose_mini_box_one {
     margin-top: 80px;
 }
 
@@ -227,7 +223,7 @@ hr {
     margin-top: 10px;
 }
 
-.choose_mini_box2 {
+.choose_mini_box_two {
     display: flex;
     flex-direction: column;
     text-align: start;
@@ -243,7 +239,7 @@ hr {
     margin: 10px;
 }
 
-.choose_mini_box3 {
+.choose_mini_box_three {
     margin-top: 100px;
     display: flex;
     flex-direction: column;
@@ -272,11 +268,15 @@ hr {
     transition: 0.8s;
 }
 
-.choose_mini_boxx3 {
+.choose_mini__boxxx {
     margin-top: 57px;
 }
 
-.choose_mini_boxx3 h1 {
+.choose_mini_box__boxxx {
+    margin-top: 55px;
+}
+
+.choose_mini_box__boxxx h1 {
     margin-top: 17px;
     font-weight: 900;
 }
@@ -291,12 +291,16 @@ hr {
 
 }
 
-.choose_mini_boxxx3 {
-    margin-top: 10px;
+.choose_mini__boxx {
+    margin-top: 8px;
 }
 
-.choose_mini_boxxx3 h1 {
+.choose_mini__boxx h1 {
     margin-top: 13px;
+}
+
+.choose_mini_boxxx_three {
+    margin-top: 10px;
 }
 
 .select_red{
